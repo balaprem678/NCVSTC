@@ -1,5 +1,6 @@
 'use client';
 
+import React from 'react';
 import Link from 'next/link';
 
 export default function HomePrograms() {
@@ -7,86 +8,143 @@ export default function HomePrograms() {
         {
             title: 'Teacher Training Education',
             img: 'https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&q=80',
-            desc: 'Empowering educators with modern pedagogies, classroom management, and child psychology. Programs range from Early Childhood to Advanced Higher Education methodologies.'
+            desc: 'Empowering educators with modern pedagogies, classroom management, and child psychology from Early Childhood to Higher Education.',
+            courses: '12+ Courses',
+            tag: 'Pedagogy',
         },
         {
             title: 'Computer & IT Skills',
             img: 'https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80',
-            desc: 'Industry-aligned tech education covering Software Development, Networking, Data Science, Cyber Security, and basic IT literacy for the digital age workforce.'
+            desc: 'Industry-aligned tech education covering Software Development, Networking, Data Management, Cyber Security, and Digital Literacy.',
+            courses: '24+ Courses',
+            tag: 'Technology',
         },
         {
             title: 'Health & Paramedical Science',
             img: 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80',
-            desc: 'Critical allied healthcare training including Medical Lab Technology, Radiology, Nursing Assistants, and Hospital Administration to support global medical infrastructure.'
+            desc: 'Critical allied healthcare training including Medical Lab Technology, Radiology, Nursing Assistance, and Hospital Administration.',
+            courses: '18+ Courses',
+            tag: 'Healthcare',
         },
         {
             title: 'Vocational Engineering',
             img: 'https://images.unsplash.com/photo-1581092335397-9583eb92d232?auto=format&fit=crop&q=80',
-            desc: 'Practical, hands-on engineering programs in Civil, Mechanical, Electrical, and Automobile sectors focusing on industry-ready technical competencies.'
+            desc: 'Practical, hands-on engineering programs in Civil, Mechanical, Electrical, and Automobile sectors focusing on technical competencies.',
+            courses: '15+ Courses',
+            tag: 'Engineering',
         },
         {
-            title: 'Agriculture & Veterinary',
+            title: 'Agriculture & Veterinary Science',
             img: 'https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&q=80',
-            desc: 'Sustainable farming techniques, modern agribusiness management, and veterinary assistant programs to boost rural economy and food security.'
+            desc: 'Sustainable farming techniques, modern agribusiness management, organic agriculture, and veterinary assistant certifications.',
+            courses: '10+ Courses',
+            tag: 'Agriculture',
         },
         {
             title: 'Hotel Management & Tourism',
             img: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80',
-            desc: 'Comprehensive hospitality training covering Culinary Arts, F&B Service, Front Office, and Travel & Tourism operations for the booming hospitality sector.'
-        }
+            desc: 'Comprehensive hospitality training covering Culinary Arts, F&B Service, Front Office, and Travel & Tourism operations.',
+            courses: '14+ Courses',
+            tag: 'Hospitality',
+        },
+    ];
+
+    const learningModes = [
+        { icon: '💻', title: 'Online Education', desc: 'Interactive digital learning modules' },
+        { icon: '📖', title: 'Open Learning', desc: 'Self-paced flexible study formats' },
+        { icon: '📬', title: 'Distance Education', desc: 'Comprehensive postal & physical materials' },
+        { icon: '🏭', title: 'Industry Apprenticeships', desc: 'Direct on-the-job practical exposure' },
     ];
 
     return (
-        <section id="programs" className="py-16 md:py-24 bg-white">
-            <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
-
-                <div className="text-center max-w-2xl mx-auto mb-16">
-                    <div className="inline-flex items-center gap-2 text-[0.72rem] font-bold tracking-[0.12em] uppercase text-[#0F7B6C] mb-3">
-                        <div className="w-5 h-0.5 bg-[#0F7B6C] rounded-full"></div>
-                        Explore Offerings
-                        <div className="w-5 h-0.5 bg-[#0F7B6C] rounded-full"></div>
+        <section id="programs" className="py-16 sm:py-24 bg-white border-b border-[#E2E8F0]">
+            <div className="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8">
+                {/* Header */}
+                <div className="text-center max-w-2xl mx-auto mb-14">
+                    <div className="inline-flex items-center gap-2 text-xs font-bold tracking-widest uppercase text-[#0F7B6C] mb-2.5">
+                        <span className="w-5 h-0.5 bg-[#0F7B6C] rounded-full"></span>
+                        Academic Sectors
+                        <span className="w-5 h-0.5 bg-[#0F7B6C] rounded-full"></span>
                     </div>
-                    <h2 className="font-serif text-[clamp(2rem,4vw,2.8rem)] font-bold text-[#0F2347] mb-4 leading-tight">
-                        Academic <span className="font-normal text-[#13A090]">Sectors</span>
+                    <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-[#0B2A4A] mb-3">
+                        Vocational &amp; Skill <span className="text-[#0F7B6C]">Programmes</span>
                     </h2>
-                    <p className="text-[#4A5568] leading-relaxed">
-                        Discover our diverse range of vocational and skill development programs, designed in alignment with industry standards to ensure global employability and entrepreneurial success.
+                    <p className="text-sm sm:text-base text-[#4A5568]">
+                        High-demand certification and diploma programs designed to enhance employment opportunities in the modern economy.
                     </p>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    {programs.map((program, i) => (
-                        <div key={i} className="group bg-white rounded-xl overflow-hidden border border-[#DDE3F0] transition-all duration-300 hover:shadow-[0_12px_40px_rgba(27,58,107,0.14)] hover:-translate-y-1">
-                            <div className="h-48 relative overflow-hidden">
-                                <div className="absolute inset-0 bg-black/10 z-10 group-hover:bg-transparent transition-colors duration-300"></div>
-                                <img
-                                    src={program.img}
-                                    alt={program.title}
-                                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                                />
-                            </div>
-                            <div className="p-6 relative">
-                                <div className="w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-md absolute -top-5 right-6 border border-[#EEF2FA] text-[#0F7B6C] transition-colors group-hover:bg-[#E8920A] group-hover:text-white">
-                                    ↗
+                {/* Cards Grid */}
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-14">
+                    {programs.map((program, idx) => (
+                        <div
+                            key={idx}
+                            className="group bg-white rounded-xl overflow-hidden border border-[#CFE3F2] transition-all duration-300 hover:shadow-[0_12px_36px_rgba(11,42,74,0.1)] hover:-translate-y-1.5 flex flex-col justify-between"
+                        >
+                            <div>
+                                <div className="h-48 relative overflow-hidden bg-slate-100">
+                                    <img
+                                        src={program.img}
+                                        alt={program.title}
+                                        className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                    />
+                                    <div className="absolute top-3 left-3 bg-white/90 backdrop-blur-sm px-2.5 py-1 rounded-md text-[11px] font-bold text-[#0B2A4A] border border-[#CFE3F2] shadow-sm">
+                                        {program.courses}
+                                    </div>
+                                    <div className="absolute top-3 right-3 bg-[#0F7B6C] text-white px-2.5 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider shadow-sm">
+                                        {program.tag}
+                                    </div>
                                 </div>
-                                <h3 className="font-serif text-xl font-bold text-[#0F2347] mb-3 group-hover:text-[#13A090] transition-colors">
-                                    {program.title}
-                                </h3>
-                                <p className="text-sm text-[#718096] leading-relaxed mb-5 line-clamp-3">
-                                    {program.desc}
-                                </p>
-                                <Link href="/programs" className="inline-flex items-center font-bold text-xs uppercase tracking-wider text-[#0F2347] group-hover:text-[#E8920A] transition-colors">
-                                    View Courses <span className="ml-2 group-hover:translate-x-1 transition-transform">→</span>
+
+                                <div className="p-6">
+                                    <h3 className="font-serif text-xl font-bold text-[#0B2A4A] mb-2.5 group-hover:text-[#0F7B6C] transition-colors">
+                                        {program.title}
+                                    </h3>
+                                    <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed mb-4">
+                                        {program.desc}
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div className="px-6 pb-6 pt-0">
+                                <Link
+                                    href="/services/courses"
+                                    className="inline-flex items-center text-xs font-bold uppercase tracking-wider text-[#0F7B6C] group-hover:text-[#E8920A] transition-colors"
+                                >
+                                    Explore Courses <span className="ml-1.5 group-hover:translate-x-1 transition-transform">→</span>
                                 </Link>
                             </div>
                         </div>
                     ))}
                 </div>
 
-                <div className="text-center mt-12">
-                    <Link href="/programs" className="inline-flex items-center justify-center gap-2 px-8 py-3.5 bg-transparent text-[#1B3A6B] border border-[#1B3A6B] rounded-lg font-bold text-sm tracking-wide transition-all hover:bg-[#1B3A6B] hover:text-white group">
-                        Browse All 50+ Programs
-                        <span className="group-hover:translate-x-1 transition-transform">→</span>
+                {/* Learning Modes Bar */}
+                <div className="bg-[#F4FAFE] border border-[#CFE3F2] rounded-2xl p-6 sm:p-8">
+                    <div className="text-center mb-6">
+                        <span className="text-xs font-bold uppercase tracking-wider text-[#E8920A]">Flexible Delivery</span>
+                        <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#0B2A4A]">
+                            Four Modern Learning Modes
+                        </h3>
+                    </div>
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                        {learningModes.map((mode, idx) => (
+                            <div key={idx} className="bg-white p-4 rounded-xl border border-[#CFE3F2] text-center shadow-xs">
+                                <div className="text-2xl mb-1.5">{mode.icon}</div>
+                                <h4 className="font-bold text-sm text-[#0B2A4A] mb-1">{mode.title}</h4>
+                                <p className="text-xs text-[#64748B]">{mode.desc}</p>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+
+                {/* Bottom Action */}
+                <div className="text-center mt-10">
+                    <Link
+                        href="/services/courses"
+                        className="inline-flex items-center justify-center gap-2 px-8 py-3.5 bg-[#0B2A4A] text-white rounded-lg font-bold text-sm hover:bg-[#0F7B6C] transition-colors shadow-sm"
+                    >
+                        <span>View Complete 100+ Course Directory</span>
+                        <span>→</span>
                     </Link>
                 </div>
             </div>

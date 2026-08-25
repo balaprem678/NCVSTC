@@ -3,14 +3,14 @@
 // ========================================================
 
 // ===== VARIABLES =====
-$primary-bg: #0f2347;
+$primary-bg: #f4fafe;
 $secondary-bg: #0f7b6c;
 $accent: #e8920a;
 $accent-light: #13a090;
-$text-primary: #fafbff;
-$text-secondary: rgba(255, 255, 255, 0.6);
-$text-muted: rgba(255, 255, 255, 0.4);
-$border-color: rgba(255, 255, 255, 0.1);
+$text-primary: #0b2a4a;
+$text-secondary: #52677d;
+$text-muted: #70859a;
+$border-color: #cfe3f2;
 $transition: 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 $border-radius: 8px;
 $border-radius-lg: 12px;
@@ -33,7 +33,7 @@ $border-radius-lg: 12px;
 .footer {
   background: $primary-bg;
   padding: 4rem 0 2rem;
-  border-top: 6px solid $secondary-bg;
+  border-top: 6px solid #38bdf8;
   font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
 
   .footer-container {
@@ -79,7 +79,7 @@ $border-radius-lg: 12px;
       svg {
         width: 100%;
         height: auto;
-        filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.3));
+        filter: drop-shadow(0 4px 6px rgba(11, 42, 74, 0.14));
       }
     }
 
@@ -108,9 +108,9 @@ $border-radius-lg: 12px;
         width: 2rem;
         height: 2rem;
         border-radius: 50%;
-        background: rgba(255, 255, 255, 0.1);
+        background: #e0f2fe;
         @include flex-center;
-        color: rgba(255, 255, 255, 0.5);
+        color: #075985;
         font-weight: 700;
         font-size: 0.75rem;
         transition: all $transition;
@@ -214,7 +214,7 @@ $border-radius-lg: 12px;
     .support-card {
       margin-top: 2rem;
       padding: 1rem;
-      background: rgba(255, 255, 255, 0.05);
+      background: #ffffff;
       border: 1px solid $border-color;
       border-radius: $border-radius;
       text-align: left;
@@ -225,7 +225,7 @@ $border-radius-lg: 12px;
         gap: 0.5rem;
         font-size: 0.75rem;
         font-weight: 600;
-        color: rgba(255, 255, 255, 0.8);
+        color: $text-primary;
         margin-bottom: 0.25rem;
 
         &::before {

@@ -25,23 +25,23 @@ export default function AdminLayout({
     return (
         <div className="min-h-screen bg-gray-50 flex">
             {/* Sidebar */}
-            <aside className="w-64 bg-gray-900 text-white hidden md:flex flex-col fixed h-full z-10 transition-all duration-300">
-                <div className="p-6 bg-gray-950 flex flex-col justify-center h-20">
-                    <Link href="/" className="text-xl font-bold tracking-wider">NCVSTC <span className="text-blue-500">ADMIN</span></Link>
+            <aside className="w-64 bg-white border-r border-sky-100 text-navy-dark hidden md:flex flex-col fixed h-full z-10 transition-all duration-300">
+                <div className="p-6 bg-sky-50 border-b border-sky-100 flex flex-col justify-center h-20">
+                    <Link href="/" className="text-xl font-bold tracking-wider">NCVSTC <span className="text-sky-600">ADMIN</span></Link>
                 </div>
                 <nav className="flex-1 py-6 px-4 space-y-2">
-                    <Link href="/admin/dashboard" className="flex items-center px-4 py-3 text-sm font-medium rounded-lg hover:bg-gray-800 transition">
-                        <LayoutDashboard className="w-5 h-5 mr-3 text-gray-400" /> Dashboard Overview
+                    <Link href="/admin/dashboard" className="flex items-center px-4 py-3 text-sm font-medium rounded-lg hover:bg-sky-50 transition">
+                        <LayoutDashboard className="w-5 h-5 mr-3 text-sky-600" /> Dashboard Overview
                     </Link>
-                    <Link href="/admin/users" className="flex items-center px-4 py-3 text-sm font-medium rounded-lg hover:bg-gray-800 transition">
-                        <Users className="w-5 h-5 mr-3 text-gray-400" /> Users & Institutions
+                    <Link href="/admin/users" className="flex items-center px-4 py-3 text-sm font-medium rounded-lg hover:bg-sky-50 transition">
+                        <Users className="w-5 h-5 mr-3 text-sky-600" /> Users & Institutions
                     </Link>
-                    <Link href="/admin/categories" className="flex items-center px-4 py-3 text-sm font-medium rounded-lg hover:bg-gray-800 transition">
-                        <Tags className="w-5 h-5 mr-3 text-gray-400" /> Categories
+                    <Link href="/admin/categories" className="flex items-center px-4 py-3 text-sm font-medium rounded-lg hover:bg-sky-50 transition">
+                        <Tags className="w-5 h-5 mr-3 text-sky-600" /> Categories
                     </Link>
                 </nav>
-                <div className="p-4 bg-gray-950">
-                    <button onClick={() => { logout(); router.push('/'); }} className="flex w-full items-center px-4 py-3 text-sm font-medium rounded-lg text-red-500 hover:bg-gray-800 transition">
+                <div className="p-4 bg-sky-50 border-t border-sky-100">
+                    <button onClick={() => { logout(); router.push('/'); }} className="flex w-full items-center px-4 py-3 text-sm font-medium rounded-lg text-red-600 hover:bg-red-50 transition">
                         <LogOut className="w-5 h-5 mr-3 text-red-500" /> Sign Out
                     </button>
                 </div>
