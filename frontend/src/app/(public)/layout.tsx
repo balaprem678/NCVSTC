@@ -1,6 +1,7 @@
 import TopBar from './components/TopBar';
 import Navbar from '../../components/Navbar';
 import HomeFooter from './components/HomeFooter';
+import PageBanner from './components/PageBanner';
 
 export default function PublicLayout({
     children,
@@ -11,6 +12,7 @@ export default function PublicLayout({
         <div className="min-h-screen flex flex-col font-sans">
             <TopBar />
             <Navbar />
+            <PageBanner />
             <main className="flex-1">
                 {children}
             </main>

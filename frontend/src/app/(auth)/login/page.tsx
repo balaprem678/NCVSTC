@@ -8,6 +8,7 @@ import { zodResolver } from '@hookform/resolvers/zod';
 import * as z from 'zod';
 import api from '@/lib/api';
 import { useAuthStore } from '@/lib/store';
+import PageBanner from '../../(public)/components/PageBanner';
 
 const loginSchema = z.object({
     email: z.string().email('Please enter a valid email address'),
@@ -49,6 +50,8 @@ export default function LoginPage() {
     };
 
     return (
+        <>
+        <PageBanner />
         <div className="min-h-screen bg-gray-50 flex flex-col justify-center py-12 sm:px-6 lg:px-8">
             <div className="sm:mx-auto sm:w-full sm:max-w-md">
                 <h2 className="mt-6 text-center text-3xl font-extrabold text-gray-900">
@@ -108,5 +111,6 @@ export default function LoginPage() {
                 </div>
             </div>
         </div>
+        </>
     );
 }

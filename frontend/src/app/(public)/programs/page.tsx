@@ -9,6 +9,24 @@ export const metadata: Metadata = {
 export default function ProgramsPage() {
     const programs = [
         {
+            sector: 'Montessori Teacher Training',
+            img: 'https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80',
+            courses: [
+                'Montessori Teacher Training (MTT)',
+                'Early Childhood Care Education (ECCE)',
+                'Nursery Teacher Training (NTT)'
+            ]
+        },
+        {
+            sector: 'Medical Coding',
+            img: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80',
+            courses: [
+                'Medical Coding',
+                'Medical Billing',
+                'Clinical Documentation'
+            ]
+        },
+        {
             sector: 'Teacher Training Education',
             img: 'https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&q=80',
             courses: [

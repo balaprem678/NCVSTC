@@ -5,6 +5,7 @@ import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { useAuthStore } from '@/lib/store';
 import { LayoutDashboard, BookMarked, FileText, Settings, LogOut } from 'lucide-react';
+import PageBanner from '../(public)/components/PageBanner';
 
 export default function StudentLayout({
     children,
@@ -56,6 +57,7 @@ export default function StudentLayout({
                 <header className="bg-white border-b border-gray-200 h-16 flex items-center px-8 md:hidden">
                     <div className="font-bold text-blue-600 text-lg">NCVSTC Student</div>
                 </header>
+                <PageBanner />
                 <div className="p-8">
                     {children}
                 </div>

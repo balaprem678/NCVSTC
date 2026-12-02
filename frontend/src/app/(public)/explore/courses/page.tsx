@@ -8,6 +8,20 @@ import { Search, MapPin, Clock, IndianRupee } from 'lucide-react';
 export default function ExploreCourses() {
     const [courses, setCourses] = useState([]);
     const [loading, setLoading] = useState(true);
+    const featuredCourses = [
+        {
+            title: 'Montessori Teacher Training (MTT)',
+            category: 'Teacher Training',
+            description: 'Practical Montessori methodology training for early childhood educators.',
+            duration: '6-12 Months',
+        },
+        {
+            title: 'Medical Coding',
+            category: 'Health & Paramedical',
+            description: 'Professional training in medical records, diagnosis coding, and healthcare billing.',
+            duration: '6-12 Months',
+        },
+    ];
 
     useEffect(() => {
         const fetchCourses = async () => {
@@ -38,6 +52,35 @@ export default function ExploreCourses() {
                         className="pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none w-full md:w-80"
                     />
                 </div>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+                {featuredCourses.map((course, index) => (
+                    <article
+                        key={course.title}
+                        className="relative overflow-hidden rounded-2xl border border-[#CFE3F2] bg-gradient-to-br from-[#0B2A4A] to-[#075985] p-6 text-white shadow-lg"
+                    >
+                        <span className="absolute right-5 top-4 text-5xl font-black text-white/5">0{index + 1}</span>
+                        <span className="inline-flex rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-[#9CE6DA]">
+                            Featured Course
+                        </span>
+                        <h2 className="mt-4 text-2xl font-bold">{course.title}</h2>
+                        <p className="mt-2 max-w-xl text-sm leading-relaxed text-white/75">{course.description}</p>
+                        <div className="mt-5 flex flex-wrap items-center gap-4 text-sm text-white/90">
+                            <span className="flex items-center">
+                                <Clock className="mr-2 h-4 w-4 text-[#F2B544]" />
+                                {course.duration}
+                            </span>
+                            <span className="rounded-md bg-[#E8920A] px-3 py-1 text-xs font-bold">{course.category}</span>
+                        </div>
+                        <Link
+                            href="/register"
+                            className="mt-6 inline-flex items-center justify-center rounded-lg bg-white px-5 py-2.5 text-sm font-bold text-[#0B2A4A] transition hover:bg-[#E0F2FE]"
+                        >
+                            Apply Now →
+                        </Link>
+                    </article>
+                ))}
             </div>
 
             {loading ? (

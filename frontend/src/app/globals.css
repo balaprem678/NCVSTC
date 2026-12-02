@@ -120,9 +120,40 @@
 
   body {
     @apply bg-background text-foreground;
+    background-image:
+      radial-gradient(circle at 100% 0%, rgba(14, 165, 233, .035), transparent 28rem),
+      linear-gradient(180deg, #ffffff 0%, #f7fbfe 100%);
   }
 
   html {
     @apply font-sans;
+    scroll-behavior: smooth;
+  }
+}
+
+/* Shared public-page polish */
+main {
+  min-width: 0;
+}
+
+main section {
+  scroll-margin-top: 92px;
+}
+
+main img {
+  image-rendering: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
   }
 }

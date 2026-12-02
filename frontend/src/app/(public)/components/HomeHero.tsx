@@ -100,75 +100,30 @@ const HomeHero: React.FC = () => {
                         {/* Right Content Column: Floating Showcase Card */}
                         <div className="hero-showcase-column">
                             <div className="showcase-card">
-                                <div className="card-top-decoration"></div>
-                                <div className="showcase-card-header">
-                                    <div className="header-text-group">
-                                        <span className="header-pretitle">National Impact</span>
-                                        <h3 className="header-title">Our Achievements</h3>
+                                <div className="showcase-image">
+                                    <img src="/banners/about.jpg" alt="NCVSTC students and educators collaborating" />
+                                    <div className="showcase-image-overlay" />
+                                    <div className="showcase-status">
+                                        <span className="status-live-dot" />
+                                        Admissions 2026–27
                                     </div>
-                                    <div className="live-status-pill">
-                                        <span className="status-live-dot"></span>
-                                        <span>2026-27 Active</span>
-                                    </div>
-                                </div>
-
-                                <div className="metrics-list-grid">
-                                    <div className="metric-box">
-                                        <div className="metric-header-row">
-                                            <span className="metric-num-highlight">100+</span>
-                                            <span className="metric-title-text">Career Courses</span>
-                                        </div>
-                                        <div className="progress-track">
-                                            <div className="progress-fill" style={{ width: '95%', background: 'linear-gradient(90deg, #0F7B6C, #13A090)' }}></div>
-                                        </div>
-                                    </div>
-
-                                    <div className="metric-box">
-                                        <div className="metric-header-row">
-                                            <span className="metric-num-highlight">500+</span>
-                                            <span className="metric-title-text">Study Centres</span>
-                                        </div>
-                                        <div className="progress-track">
-                                            <div className="progress-fill" style={{ width: '88%', background: 'linear-gradient(90deg, #E8920A, #F59E0B)' }}></div>
-                                        </div>
-                                    </div>
-
-                                    <div className="metric-box">
-                                        <div className="metric-header-row">
-                                            <span className="metric-num-highlight">50K+</span>
-                                            <span className="metric-title-text">Students Trained</span>
-                                        </div>
-                                        <div className="progress-track">
-                                            <div className="progress-fill" style={{ width: '92%', background: 'linear-gradient(90deg, #0284C7, #38BDF8)' }}></div>
-                                        </div>
-                                    </div>
-
-                                    <div className="metric-box">
-                                        <div className="metric-header-row">
-                                            <span className="metric-num-highlight">25+</span>
-                                            <span className="metric-title-text">State &amp; Regional Offices</span>
-                                        </div>
-                                        <div className="progress-track">
-                                            <div className="progress-fill" style={{ width: '80%', background: 'linear-gradient(90deg, #075985, #0F7B6C)' }}></div>
-                                        </div>
-                                    </div>
-
-                                    <div className="metric-box">
-                                        <div className="metric-header-row">
-                                            <span className="metric-num-highlight">15+</span>
-                                            <span className="metric-title-text">Years of Excellence</span>
-                                        </div>
-                                        <div className="progress-track">
-                                            <div className="progress-fill" style={{ width: '98%', background: 'linear-gradient(90deg, #E8920A, #0F7B6C)' }}></div>
-                                        </div>
+                                    <div className="showcase-caption">
+                                        <span>Building careers</span>
+                                        <strong>Skills that move India forward</strong>
                                     </div>
                                 </div>
-
-                                <div className="card-seal-footer">
-                                    <div className="seal-icon">🏅</div>
-                                    <div className="seal-text">
-                                        <strong>Govt. Recognized Framework</strong>
-                                        <span>Standardized vocational curriculum across India</span>
+                                <div className="showcase-metrics">
+                                    <div className="showcase-metric">
+                                        <strong>100+</strong>
+                                        <span>Career Courses</span>
+                                    </div>
+                                    <div className="showcase-metric">
+                                        <strong>500+</strong>
+                                        <span>Study Centres</span>
+                                    </div>
+                                    <div className="showcase-metric">
+                                        <strong>50K+</strong>
+                                        <span>Students Trained</span>
                                     </div>
                                 </div>
                             </div>

@@ -5,6 +5,7 @@ import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { useAuthStore } from '@/lib/store';
 import { LayoutDashboard, Book, Users, LogOut, FileCheck2 } from 'lucide-react';
+import PageBanner from '../(public)/components/PageBanner';
 
 export default function InstitutionLayout({
     children,
@@ -57,6 +58,7 @@ export default function InstitutionLayout({
                     <div className="font-bold text-gray-900 text-lg hidden md:block">Institution Dashboard</div>
                     <div className="font-bold text-blue-600 text-lg md:hidden">NCVSTC Institute</div>
                 </header>
+                <PageBanner />
                 <div className="p-8 flex-1">
                     {children}
                 </div>

@@ -5,6 +5,7 @@ import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { useAuthStore } from '@/lib/store';
 import { LayoutDashboard, Users, LogOut, Tags } from 'lucide-react';
+import PageBanner from '../(public)/components/PageBanner';
 
 export default function AdminLayout({
     children,
@@ -56,6 +57,7 @@ export default function AdminLayout({
                         🟢 System Online
                     </div>
                 </header>
+                <PageBanner />
                 <div className="p-8 flex-1 bg-gray-50">
                     {children}
                 </div>
