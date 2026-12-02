@@ -205,7 +205,7 @@ export default function PageBanner() {
         <section
             className="page-banner"
             aria-labelledby="page-banner-title"
-            style={{ backgroundImage: `linear-gradient(90deg, rgba(7, 24, 43, .88) 0%, rgba(7, 24, 43, .66) 48%, rgba(7, 24, 43, .2) 100%), url("${image}")` }}
+            style={{ backgroundImage: `url("${image}")` }}
         >
             <div className="page-banner__content">
                 <nav aria-label="Breadcrumb" className="page-banner__breadcrumb">

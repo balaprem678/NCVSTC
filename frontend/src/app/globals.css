@@ -144,6 +144,81 @@ main img {
   image-rendering: auto;
 }
 
+@keyframes ncv-reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes ncv-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes ncv-sheen {
+  0% { transform: translateX(-130%) skewX(-18deg); }
+  55%, 100% { transform: translateX(250%) skewX(-18deg); }
+}
+
+@keyframes ncv-marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.home-reveal {
+  transition:
+    opacity .72s cubic-bezier(.22, 1, .36, 1),
+    transform .72s cubic-bezier(.22, 1, .36, 1);
+}
+
+.motion-ready main > section:not(.is-visible),
+.motion-ready main > div > section:not(.is-visible),
+.motion-ready .home-reveal:not(.is-visible) {
+  opacity: 0;
+  transform: translateY(34px);
+}
+
+.motion-ready main > section.is-visible,
+.motion-ready main > div > section.is-visible,
+.motion-ready .home-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.home-float {
+  animation: ncv-float 5s ease-in-out infinite;
+}
+
+.home-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.home-sheen::after {
+  position: absolute;
+  inset: 0 auto 0 -35%;
+  width: 24%;
+  content: '';
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .32), transparent);
+  animation: ncv-sheen 4.8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.home-marquee {
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+
+.home-marquee__track {
+  width: max-content;
+  animation: ncv-marquee 24s linear infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -155,5 +230,12 @@ main img {
     animation-duration: .01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: .01ms !important;
+  }
+
+  .motion-ready main > section:not(.is-visible),
+  .motion-ready main > div > section:not(.is-visible),
+  .motion-ready .home-reveal:not(.is-visible) {
+    opacity: 1;
+    transform: none;
   }
 }

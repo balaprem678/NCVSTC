@@ -8,7 +8,7 @@ export default function HomeOrgChart() {
         <section className="py-16 sm:py-24 bg-[#F8FAFC] border-b border-[#E2E8F0] relative overflow-hidden">
             <div className="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8">
                 {/* Header */}
-                <div className="text-center max-w-2xl mx-auto mb-14">
+                <div className="home-reveal text-center max-w-2xl mx-auto mb-14" style={{ '--reveal-delay': '80ms' } as React.CSSProperties}>
                     <div className="inline-flex items-center gap-2 text-xs font-bold tracking-widest uppercase text-[#0F7B6C] mb-2.5">
                         <span className="w-5 h-0.5 bg-[#0F7B6C] rounded-full"></span>
                         Governance Structure
@@ -25,7 +25,7 @@ export default function HomeOrgChart() {
                 {/* Tree Structure */}
                 <div className="flex flex-col items-center max-w-4xl mx-auto">
                     {/* Top Level: Apex Body */}
-                    <div className="relative group">
+                    <div className="home-reveal relative group" style={{ '--reveal-delay': '180ms' } as React.CSSProperties}>
                         <div className="bg-white text-center px-8 py-5 rounded-xl border-2 border-[#0B2A4A] shadow-[0_8px_24px_rgba(11,42,74,0.1)] transition-transform duration-300 hover:scale-105 min-w-[280px] sm:min-w-[340px]">
                             <div className="text-[#0F7B6C] text-xs font-bold tracking-widest uppercase mb-1">
                                 Apex Autonomous Body
@@ -54,7 +54,7 @@ export default function HomeOrgChart() {
                         {/* Node 1: SPO */}
                         <div className="flex flex-col items-center">
                             <div className="w-0.5 h-6 bg-[#0F7B6C]"></div>
-                            <div className="bg-white border border-[#CFE3F2] text-center p-4 rounded-xl shadow-xs w-full hover:border-[#0F7B6C] hover:shadow-md transition-all">
+                            <div className="home-float bg-white border border-[#CFE3F2] text-center p-4 rounded-xl shadow-xs w-full hover:border-[#0F7B6C] hover:shadow-md transition-all">
                                 <div className="text-[#E8920A] text-xs font-bold tracking-wider uppercase mb-1">
                                     S P O
                                 </div>

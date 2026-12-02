@@ -7,7 +7,7 @@ export default function HomeContactCTA() {
     return (
         <section className="py-16 sm:py-24 bg-white">
             <div className="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8">
-                <div className="relative rounded-3xl bg-gradient-to-br from-[#0B2A4A] via-[#123B66] to-[#075985] p-8 sm:p-12 lg:p-16 text-white overflow-hidden shadow-[0_20px_50px_rgba(11,42,74,0.2)]">
+                <div className="home-sheen home-reveal relative rounded-3xl bg-gradient-to-br from-[#0B2A4A] via-[#123B66] to-[#075985] p-8 sm:p-12 lg:p-16 text-white overflow-hidden shadow-[0_20px_50px_rgba(11,42,74,0.2)]" style={{ '--reveal-delay': '100ms' } as React.CSSProperties}>
                     {/* Decorative ambient gradients */}
                     <div className="absolute top-0 right-0 w-96 h-96 bg-[#13A090]/20 rounded-full blur-3xl pointer-events-none"></div>
                     <div className="absolute bottom-0 left-0 w-96 h-96 bg-[#E8920A]/20 rounded-full blur-3xl pointer-events-none"></div>

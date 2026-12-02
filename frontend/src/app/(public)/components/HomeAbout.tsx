@@ -43,7 +43,7 @@ export default function HomeAbout() {
             <div className="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                     {/* Left Column: Story & Vision */}
-                    <div className="lg:col-span-7">
+                    <div className="home-reveal lg:col-span-7" style={{ '--reveal-delay': '100ms' } as React.CSSProperties}>
                         <div className="inline-flex items-center gap-2 text-xs font-bold tracking-widest uppercase text-[#0F7B6C] mb-3">
                             <span className="w-5 h-0.5 bg-[#0F7B6C] rounded-full"></span>
                             Statutory Profile &amp; Mission
@@ -67,7 +67,8 @@ export default function HomeAbout() {
                             {pillars.map((p, idx) => (
                                 <div
                                     key={idx}
-                                    className="bg-white p-4 rounded-xl border border-[#CFE3F2] shadow-sm hover:shadow-md transition-shadow"
+                                    className="home-reveal bg-white p-4 rounded-xl border border-[#CFE3F2] shadow-sm hover:shadow-md hover:-translate-y-1 transition-all"
+                                    style={{ '--reveal-delay': `${180 + idx * 70}ms` } as React.CSSProperties}
                                 >
                                     <div className="text-2xl mb-2">{p.icon}</div>
                                     <h4 className="font-bold text-sm text-[#0B2A4A] mb-1">{p.title}</h4>
@@ -95,12 +96,14 @@ export default function HomeAbout() {
 
                     {/* Right Column: Stats & Trust Card */}
                     <div className="lg:col-span-5">
-                        <div className="bg-white rounded-2xl border border-[#CFE3F2] p-6 sm:p-8 shadow-[0_12px_40px_rgba(11,42,74,0.08)]">
+                                <div className="home-float relative bg-[#0B2A4A] rounded-2xl border border-white/10 p-6 sm:p-8 shadow-[0_18px_50px_rgba(11,42,74,0.18)] overflow-hidden">
+                                    <div className="absolute -right-12 -top-12 h-40 w-40 rounded-full bg-[#13A090]/20 blur-2xl"></div>
+                                    <div className="relative">
                             <div className="border-b border-[#E2E8F0] pb-4 mb-6">
-                                <span className="text-xs font-bold uppercase tracking-wider text-[#E8920A]">
+                                        <span className="text-xs font-bold uppercase tracking-wider text-[#FBBF24]">
                                     Proven Track Record
                                 </span>
-                                <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#0B2A4A]">
+                                        <h3 className="font-serif text-xl sm:text-2xl font-bold text-white">
                                     Empowering the Nation
                                 </h3>
                             </div>
@@ -109,22 +112,23 @@ export default function HomeAbout() {
                                 {stats.map((s, idx) => (
                                     <div
                                         key={idx}
-                                        className="bg-[#F4FAFE] p-4 rounded-xl border border-[#CFE3F2] text-center"
+                                                className="bg-white/[0.08] p-4 rounded-xl border border-white/10 text-center backdrop-blur-sm transition hover:-translate-y-1 hover:bg-white/[0.13]"
                                     >
                                         <div className="text-2xl mb-1">{s.icon}</div>
-                                        <div className={`font-serif text-2xl sm:text-3xl font-bold ${s.color} mb-1`}>
+                                                <div className="font-serif text-2xl sm:text-3xl font-bold text-white mb-1">
                                             {s.num}
                                         </div>
-                                        <div className="text-[11px] sm:text-xs font-semibold text-[#64748B] uppercase tracking-wider">
+                                                <div className="text-[11px] sm:text-xs font-semibold text-white/60 uppercase tracking-wider">
                                             {s.label}
                                         </div>
                                     </div>
                                 ))}
                             </div>
 
-                            <div className="bg-[#FEF3E2] border border-[#FDE68A] rounded-xl p-4 text-xs text-[#92400E] leading-relaxed">
+                                    <div className="bg-[#E8920A]/15 border border-[#FBBF24]/25 rounded-xl p-4 text-xs text-white/85 leading-relaxed">
                                 <strong>Constitutional Protection:</strong> Guaranteed autonomous functioning under Article 29 &amp; 30(1), empowering minorities, youth, and women through skill technology education nationwide.
                             </div>
+                                    </div>
                         </div>
                     </div>
                 </div>

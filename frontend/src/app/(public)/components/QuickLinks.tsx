@@ -62,18 +62,19 @@ export default function QuickLinks() {
     ];
 
     return (
-        <section className="py-14 sm:py-18 bg-white border-b border-[#E2E8F0]">
+        <section className="py-14 sm:py-18 bg-[#F3F8FC] border-b border-[#E2E8F0]">
             <div className="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8">
                 {/* Section Header */}
-                <div className="text-center max-w-2xl mx-auto mb-12">
+                <div className="home-reveal flex flex-col md:flex-row md:items-end md:justify-between gap-5 mb-10" style={{ '--reveal-delay': '80ms' } as React.CSSProperties}>
+                    <div className="max-w-2xl">
                     <div className="inline-flex items-center gap-2 text-xs font-bold tracking-widest uppercase text-[#0F7B6C] mb-2.5">
                         <span className="w-5 h-0.5 bg-[#0F7B6C] rounded-full"></span>
                         Quick Access Portal
-                        <span className="w-5 h-0.5 bg-[#0F7B6C] rounded-full"></span>
                     </div>
                     <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-[#0B2A4A] mb-3">
                         Student &amp; Institutional <span className="text-[#0F7B6C]">Services</span>
                     </h2>
+                    </div>
                     <p className="text-sm sm:text-base text-[#4A5568]">
                         Direct access to core statutory, academic, verification, and registration services.
                     </p>
@@ -85,11 +86,12 @@ export default function QuickLinks() {
                         <Link
                             key={idx}
                             href={item.href}
-                            className="group relative bg-[#FFFFFF] rounded-xl border border-[#CFE3F2] p-6 shadow-[0_4px_16px_rgba(11,42,74,0.05)] hover:shadow-[0_12px_32px_rgba(11,42,74,0.12)] hover:border-[#0F7B6C] transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between"
+                            className="home-reveal group relative bg-[#FFFFFF] rounded-2xl border border-[#CFE3F2] p-6 shadow-[0_8px_24px_rgba(11,42,74,0.06)] hover:shadow-[0_18px_38px_rgba(11,42,74,0.14)] hover:border-[#0F7B6C] transition-all duration-500 hover:-translate-y-2 flex flex-col justify-between"
+                            style={{ '--reveal-delay': `${180 + idx * 90}ms` } as React.CSSProperties}
                         >
                             <div>
                                 <div className="flex items-center justify-between mb-4">
-                                    <div className="w-12 h-12 rounded-lg bg-[#F4FAFE] border border-[#CFE3F2] flex items-center justify-center text-2xl group-hover:scale-110 transition-transform duration-300 shadow-sm">
+                                    <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${item.color} flex items-center justify-center text-2xl text-white group-hover:scale-110 transition-transform duration-300 shadow-md`}>
                                         {item.icon}
                                     </div>
                                     <span className={`text-[11px] font-bold px-2.5 py-0.5 rounded-full border ${item.badgeBg}`}>

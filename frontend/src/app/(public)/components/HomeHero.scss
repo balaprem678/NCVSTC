@@ -36,7 +36,7 @@ $transition-smooth: 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 .hero-section {
   position: relative;
   padding: 3.5rem 0 0 0;
-  background: linear-gradient(180deg, #FFFFFF 0%, #F4FAFE 60%, #EBF4FC 100%);
+  background: #071b31;
   overflow: hidden;
 
   @media (min-width: 768px) {
@@ -58,27 +58,13 @@ $transition-smooth: 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 
   &::after {
     position: absolute;
-    top: 0;
-    right: 0;
-    width: 54%;
-    height: 100%;
+    inset: 0;
     content: '';
-    background: url('/banners/home.jpg') center 42% / cover no-repeat;
-    opacity: 0.17;
-    mask-image: linear-gradient(90deg, transparent 0%, #000 45%);
-    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 45%);
-
-    @media (max-width: 1023px) {
-      width: 68%;
-      opacity: 0.12;
-    }
-
-    @media (max-width: 767px) {
-      width: 100%;
-      opacity: 0.08;
-      mask-image: linear-gradient(0deg, #000 0%, transparent 78%);
-      -webkit-mask-image: linear-gradient(0deg, #000 0%, transparent 78%);
-    }
+    background:
+      linear-gradient(90deg, rgba(7, 27, 49, .96) 0%, rgba(7, 27, 49, .86) 42%, rgba(7, 27, 49, .50) 100%),
+      linear-gradient(0deg, rgba(7, 27, 49, .54), transparent 55%),
+      url('/banners/home.jpg') center 42% / cover no-repeat;
+    opacity: 1;
   }
 
   .ambient-orb {
@@ -162,14 +148,14 @@ $transition-smooth: 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
   gap: 0.5rem;
   align-self: flex-start;
   padding: 0.4rem 1rem;
-  background: $teal-pale;
-  border: 1px solid rgba($teal, 0.25);
+  background: rgba(15, 123, 108, .18);
+  border: 1px solid rgba(141, 229, 215, .28);
   border-radius: 9999px;
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: $teal;
+  color: #a7eee2;
   margin-bottom: 1.25rem;
   box-shadow: 0 2px 6px rgba($teal, 0.08);
   position: relative;
@@ -206,18 +192,18 @@ $transition-smooth: 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
   font-size: clamp(2rem, 3.8vw, 3.4rem);
   font-weight: 700;
   line-height: 1.15;
-  color: $navy-dark;
+  color: #fff;
   margin-bottom: 0.75rem;
   letter-spacing: -0.01em;
 
   .highlight-teal {
-    color: $teal;
+    color: #5de0cb;
     position: relative;
   }
 
   .highlight-amber {
-    color: $amber;
-    background: linear-gradient(135deg, $amber 0%, #D97706 100%);
+    color: #ffd17a;
+    background: linear-gradient(135deg, #ffd17a 0%, #f59e0b 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -227,7 +213,7 @@ $transition-smooth: 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 .hero-council-name {
   font-size: 1rem;
   font-weight: 600;
-  color: $navy-mid;
+  color: rgba(255, 255, 255, .76);
   margin-bottom: 1.25rem;
   letter-spacing: 0.01em;
 
@@ -248,13 +234,14 @@ $transition-smooth: 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
     align-items: center;
     gap: 0.4rem;
     padding: 0.35rem 0.75rem;
-    background: #FFFFFF;
-    border: 1px solid $border-light;
+    background: rgba(255, 255, 255, .10);
+    border: 1px solid rgba(255, 255, 255, .18);
     border-radius: 8px;
     font-size: 0.75rem;
     font-weight: 600;
-    color: $navy-dark;
-    box-shadow: 0 1px 3px rgba(11, 42, 74, 0.04);
+    color: rgba(255, 255, 255, .9);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .08);
+    backdrop-filter: blur(8px);
     transition: all $transition-smooth;
 
     &:hover {
@@ -273,7 +260,7 @@ $transition-smooth: 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 .hero-description-lead {
   font-size: 0.95rem;
   line-height: 1.65;
-  color: $text-muted;
+  color: rgba(255, 255, 255, .76);
   margin-bottom: 1.25rem;
   max-width: 600px;
 }
@@ -281,13 +268,14 @@ $transition-smooth: 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 // Mission Quote Card
 .hero-mission-quote-card {
   position: relative;
-  background: #FFFFFF;
-  border: 1px solid $border-light;
+  background: rgba(255, 255, 255, .09);
+  border: 1px solid rgba(255, 255, 255, .15);
   border-left: 4px solid $amber;
   border-radius: 0 10px 10px 0;
   padding: 1rem 1.25rem 1rem 2.25rem;
   margin-bottom: 1.75rem;
-  box-shadow: 0 2px 10px rgba(11, 42, 74, 0.04);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, .10);
+  backdrop-filter: blur(10px);
 
   .quote-accent-mark {
     position: absolute;
@@ -304,7 +292,7 @@ $transition-smooth: 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
   .quote-body-text {
     font-size: 0.875rem;
     line-height: 1.6;
-    color: #334155;
+    color: rgba(255, 255, 255, .82);
     font-style: italic;
   }
 }
@@ -352,20 +340,21 @@ $transition-smooth: 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
   align-items: center;
   gap: 0.5rem;
   padding: 0.85rem 1.6rem;
-  background: #FFFFFF;
-  color: $navy-mid;
+  background: rgba(255, 255, 255, .10);
+  color: #fff;
   font-weight: 700;
   font-size: 0.95rem;
-  border: 1.5px solid $border-light;
+  border: 1px solid rgba(255, 255, 255, .28);
   border-radius: 8px;
   text-decoration: none;
-  box-shadow: 0 2px 6px rgba(11, 42, 74, 0.04);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, .10);
+  backdrop-filter: blur(8px);
   transition: all $transition-smooth;
 
   &:hover {
-    background: $azure;
-    border-color: $navy-mid;
-    color: $navy-dark;
+    background: rgba(255, 255, 255, .2);
+    border-color: rgba(255, 255, 255, .5);
+    color: #fff;
     transform: translateY(-2px);
     box-shadow: 0 4px 12px rgba(11, 42, 74, 0.08);
 
@@ -386,7 +375,7 @@ $transition-smooth: 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
   align-items: center;
   gap: 1.25rem;
   padding-top: 1.25rem;
-  border-top: 1px solid rgba($border-light, 0.8);
+  border-top: 1px solid rgba(255, 255, 255, .2);
 
   .trust-item {
     display: inline-flex;
@@ -394,7 +383,7 @@ $transition-smooth: 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
     gap: 0.4rem;
     font-size: 0.75rem;
     font-weight: 600;
-    color: $text-muted;
+    color: rgba(255, 255, 255, .72);
 
     .trust-check {
       display: inline-flex;
@@ -403,8 +392,8 @@ $transition-smooth: 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
       width: 16px;
       height: 16px;
       border-radius: 50%;
-      background: $teal-pale;
-      color: $teal;
+      background: rgba(19, 160, 144, .2);
+      color: #8de5d7;
       font-size: 0.65rem;
       font-weight: 800;
     }
@@ -713,5 +702,27 @@ $transition-smooth: 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
     @media (min-width: 768px) {
       height: 64px;
     }
+
+    path {
+      fill: #f3f8fc;
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .hero-section {
+    padding-top: 2.75rem;
+  }
+
+  .hero-main-title {
+    font-size: clamp(2.1rem, 10vw, 3rem);
+  }
+
+  .hero-layout {
+    gap: 2rem;
+  }
+
+  .hero-trust-bar {
+    gap: .75rem 1rem;
   }
 }
